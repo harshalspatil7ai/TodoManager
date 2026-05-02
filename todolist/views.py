@@ -78,6 +78,7 @@ def complete_task(request,task_id):
     return redirect("todolist") 
 @login_required
 def pending_task(request,task_id):
+    task_obj = Task.objects.get(id=task_id)
     if task_obj.owner==request.user:
         task_obj = Task.objects.get(id=task_id)
         task_obj.is_completed =False
