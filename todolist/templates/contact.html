@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+
+{% block title %}
+Contact Page
+{% endblock title %}
+
+{% block content %}
+
+<div class="container mt-5">
+    
+    <!-- Heading -->
+    <div class="text-center mb-4">
+        <h1 class="fw-bold text-primary">Contact Us</h1>
+        <p class="text-muted">We’d love to hear from you. Get in touch!</p>
+    </div>
+
+    <div class="row">
+        
+        <!-- Contact Form -->
+        <div class="col-md-6">
+            <div class="card shadow p-4">
+                <h4 class="mb-3">Send Message</h4>
+
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control" placeholder="Enter your name">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-control" placeholder="Enter your email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="4" placeholder="Write your message"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-6">
+            <div class="card shadow p-4">
+                <h4 class="mb-3">Contact Information</h4>
+
+                <p><strong>📍 Address:</strong> Pune, Maharashtra, India</p>
+                <p><strong>📧 Email:</strong>hspatil9921@gmail.com</p>
+                <p><strong>📞 Phone:</strong> +91 9923212712</p>
+
+                <hr>
+
+                <h5>Follow Us</h5>
+                <div class="d-flex gap-2">
+                    <a href="#" class="btn btn-outline-primary btn-sm">Facebook</a>
+                    <a href="#" class="btn btn-outline-dark btn-sm">Twitter</a>
+                    <a href="#" class="btn btn-outline-danger btn-sm">Instagram</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
+ 

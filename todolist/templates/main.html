@@ -1,0 +1,25 @@
+{% extends "base.html"%}
+{% load static %}
+
+{% block title %}
+   Home Page
+ {% endblock title %}
+
+ 
+ {% block content %}
+  <div class="container">
+    <img src="{% static 'image/pexels-yankrukov-8837731.jpg' %}" height="200" width="1000"> 
+   <div>
+    <div class="hero-text">
+        <h1>Stay Organized, Stay Productive</h1>
+        <p>
+            Manage your daily tasks efficiently. Add, update, and track your work 
+            with ease using our smart Todo Manager.
+        </p>
+
+        <button type="button" class="btn btn-primary">Get Started</button>
+    </div>
+
+</div>
+
+{% endblock content %}

@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+
+{% block title %}
+About Page
+{% endblock title %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <!-- Heading -->
+    <div class="text-center mb-5">
+        <h1 class="fw-bold text-primary">About Us</h1>
+        <p class="text-muted">Know more about our Todo Manager</p>
+    </div>
+
+    <!-- About Section -->
+    <div class="row align-items-center">
+        
+        <!-- Text Section -->
+        <div class="col-md-6">
+            <h3 class="fw-bold">Who We Are</h3>
+            <p class="text-muted">
+                Todo Manager is a simple web application designed to help users 
+                manage daily tasks efficiently. It improves productivity and keeps your work organized.
+            </p>
+
+            <h5 class="mt-4">Our Mission</h5>
+            <p class="text-muted">
+                Our mission is to provide a clean and user-friendly platform 
+                to track tasks and achieve goals easily.
+            </p>
+        </div>
+
+        <!-- Image Section -->
+        <div class="col-md-6 text-center">
+            <img 
+                src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600"
+                class="img-fluid rounded shadow"
+                alt="About Image">
+        </div>
+
+    </div>
+
+    <hr class="my-5">
+
+    <!-- Features Section -->
+    <div class="text-center mb-4">
+        <h3 class="fw-bold">Our Features</h3>
+    </div>
+
+    <div class="row text-center">
+        
+        <div class="col-md-4 mb-3">
+            <div class="card shadow p-3">
+                <h5>📝 Task Management</h5>
+                <p class="text-muted">Add, update and delete tasks easily.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card shadow p-3">
+                <h5>✅ Status Tracking</h5>
+                <p class="text-muted">Mark tasks as completed or pending.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card shadow p-3">
+                <h5>📄 Pagination</h5>
+                <p class="text-muted">View tasks in a structured way.</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
